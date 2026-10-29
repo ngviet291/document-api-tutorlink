@@ -1,0 +1,22 @@
+info:
+  name: sendFirstMessage
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/chatbot/messages"
+  body:
+    type: json
+    data: |-
+      {
+        "message": "Xin chào, mình muốn tìm gia sư Piano tại Phường 25"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
