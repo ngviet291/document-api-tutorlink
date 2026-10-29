@@ -10,8 +10,8 @@ http:
     type: json
     data: |-
       {
-        "email": "tutor@gmail.com",
-        "password": "Tutor@123"
+        "email": "admin@gmail.com",
+        "password": "Admin@123"
       }
 
 runtime:
