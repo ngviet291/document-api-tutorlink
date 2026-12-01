@@ -1,0 +1,28 @@
+info:
+  name: countinueConversation
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/chatbot/messages"
+  body:
+    type: json
+    data: |-
+      {
+        "conversationId": "{{conversationId}}",
+        "message": "Lớp học."
+      }
+  auth: inherit
+
+runtime:
+  variables:
+    - name: conversationId
+      value: 01a1a051-327c-7099-86b6-ec781ea72d69
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,21 @@
+info:
+  name: deleteConversation
+  type: http
+  seq: 5
+
+http:
+  method: DELETE
+  url: "{{baseUrl}}/api/v1/chatbot/conversations/{{conversationId}}"
+  auth: inherit
+
+runtime:
+  variables:
+    - name: conversationId
+      value: 01a19f30-dbdf-7fe4-9c8e-618f41725c9a
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

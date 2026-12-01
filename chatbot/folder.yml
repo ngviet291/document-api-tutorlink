@@ -1,0 +1,9 @@
+info:
+  name: chatbot
+  type: folder
+  seq: 9
+
+request:
+  auth:
+    type: bearer
+    token: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiIwMTlkNDc2NC0yYTQwLTdhODctYjBkMi1kY2JhOGM2NDE4OWIiLCJzY29wZSI6IlNUVURFTlQiLCJpc3MiOiJ0dXRvcmxpbmstYmUiLCJleHAiOjE3OTM3MTcyNDQsImlhdCI6MTc5MzcxMzY0NCwianRpIjoiYTViOWI1OTctZjRlZS00NmQ5LTkzMzktYzM2OWEyMzEyM2JhIiwidXNlcm5hbWUiOiJzdHVkZW50QGdtYWlsLmNvbSJ9.whR7ahqawlx3VAzBSlXtbh9VrvDnh1l6GcJm2zr0WwB95OOv-SPkAQda58NyU2gxYpD30DOxAjqrtCbfmkdVDw
